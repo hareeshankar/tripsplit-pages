@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Your Account — TripSplit</title>
+<style>
+  :root{
+    --parchment:#fdfbf7; --ink:#3c4031; --heading:#2d3025;
+    --sage:#5c6e58; --terracotta:#c87a5e; --muted:#8c8c7a; --line:#e6e2d3; --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--parchment);color:var(--ink);line-height:1.65;padding:40px 20px;}
+  .container{max-width:760px;margin:0 auto;}
+  header{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;margin-bottom:24px;}
+  .badge{display:inline-block;padding:4px 12px;background:#f7ede8;color:var(--terracotta);border-radius:9999px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;border:1px solid var(--line);}
+  h1{font-size:28px;color:var(--heading);margin-bottom:6px;}
+  .meta{font-size:13px;color:var(--muted);}
+  main{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;}
+  h2{font-size:19px;color:var(--heading);margin:26px 0 10px;padding-top:20px;border-top:1px solid #f2ede4;}
+  h2:first-of-type{border-top:none;padding-top:0;}
+  p{margin-bottom:12px;}
+  ul{margin:8px 0 12px 22px;} li{margin-bottom:6px;}
+  a{color:var(--sage);}
+  ol{margin:8px 0 12px 22px;} ol li{margin-bottom:8px;}
+  .card{background:var(--parchment);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;}
+  .contact{font-size:18px;font-weight:700;color:var(--sage);}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0;}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #f2ede4;vertical-align:top;}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--parchment);}
+  footer{text-align:center;font-size:12px;color:var(--muted);margin-top:24px;padding-top:16px;}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="badge">Account &amp; Data Deletion</span>
+    <h1>Delete your TripSplit account</h1>
+    <p class="meta">TripSplit Android app · package <code>com.tripsplit.app</code> · Last updated 23 August 2026</p>
+  </header>
+
+  <main>
+    <p>This page explains how to delete your TripSplit account and the data associated with it. You can delete your account directly inside the app, or request deletion by email.</p>
+
+    <h2>Option 1 — Delete in the app (fastest)</h2>
+    <ol>
+      <li>Open TripSplit and make sure you are signed in.</li>
+      <li>Tap your <strong>Account</strong> option (from the trip list screen).</li>
+      <li>Tap <strong>Delete account</strong> and confirm in the dialog.</li>
+    </ol>
+    <p>Your account and data are removed immediately, and you are signed out. For security, Google may ask you to sign in again before the deletion completes — if so, sign back in and repeat the step.</p>
+
+    <h2>Option 2 — Request deletion by email</h2>
+    <p>If you can't access the app, email us from the address associated with your account and we will process the deletion:</p>
+    <div class="card">
+      <p class="contact">hdroidtrainer@gmail.com</p>
+      <p class="meta">Subject: "Delete my TripSplit account". We may verify your identity via the email address on file before deleting.</p>
+    </div>
+
+    <h2>What gets deleted</h2>
+    <table>
+      <tr><th>Data</th><th>What happens</th></tr>
+      <tr><td>Your account (Firebase Authentication)</td><td>Permanently deleted — your email/identity is removed and you can no longer sign in.</td></tr>
+      <tr><td>Your profile record</td><td>Your <code>users/{uid}</code> profile document (name, email) is deleted.</td></tr>
+      <tr><td>Trips you created</td><td>Deleted for everyone, along with all of that trip's expenses and settlements.</td></tr>
+      <tr><td>Trips you only joined</td><td>You are removed from the trip. Because other members' balances depend on a complete ledger, expenses you already recorded remain part of that trip's history so the remaining members can still settle up correctly — but your account is no longer linked to them.</td></tr>
+    </table>
+
+    <h2>Data retention</h2>
+    <p>Account deletion is processed immediately (in-app) or within 30 days of a verified email request. Backups may persist for a short additional period before being overwritten in the ordinary course of operations. Advertising data collected by Google AdMob is governed by Google's own retention policies; you can reset your advertising identifier in your device settings at any time.</p>
+
+    <h2>Questions</h2>
+    <p>See our <a href="privacy-policy.html">Privacy Policy</a> for how TripSplit handles your data, or contact <strong>hdroidtrainer@gmail.com</strong>.</p>
+
+    <footer>© 2026 TripSplit. All rights reserved.</footer>
+  </main>
+</div>
+</body>
+</html>
